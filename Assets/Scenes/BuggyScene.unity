@@ -386,7 +386,7 @@ Camera:
   far clip plane: 1000
   field of view: 34
   orthographic: 1
-  orthographic size: 5
+  orthographic size: 5.402137
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -564,6 +564,7 @@ GameObject:
   - component: {fileID: 4792666174164193743}
   - component: {fileID: 8515623179854765327}
   - component: {fileID: 8515623179854765328}
+  - component: {fileID: 8515623179854765329}
   m_Layer: 0
   m_Name: BuggyHero
   m_TagString: Untagged
@@ -702,8 +703,32 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2c17dd7dbe4996b49b869f4d92ea67ae, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  speed: 5
+  rb: {fileID: 0}
   anim: {fileID: 1636484114749507806}
+  moveSpeed: 1
+  spriteRenderer: {fileID: 9205365899000250098}
+  moveInput: 0
+--- !u!95 &8515623179854765329
+Animator:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4651782491455546155}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 48cb658b92d7e134584d3f12ae412787, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &8570082476557414424
 GameObject:
   m_ObjectHideFlags: 0
